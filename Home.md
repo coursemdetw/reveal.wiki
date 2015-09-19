@@ -9,4 +9,4 @@ Disqus 提供各文章內容的討論互動之用用
 
 Leo Editor 則用來統整管理本倉儲中所有的資料.
 
-經由上述過程所產生的靜態超文字檔案, 則利用 github pages 展示在 http://coursemdetw.github.io 網站上上
+經由上述過程所產生的靜態超文字檔案, 則利用 github pages 展示在 http://coursemdetw.github.io/reveal 網站上
